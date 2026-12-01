@@ -88,6 +88,7 @@
   .actions .btn{flex:1 1 190px; min-height:46px; font-size:15px}
   .note{font-size:12.5px; color:var(--ink2); margin-top:8px}
   .full-note{margin-top:14px; padding-top:12px; border-top:1px solid var(--line); font-size:13px; line-height:1.75}
+  .demo-login{unicode-bidi:plaintext; font-size:12.5px}
 
   .packs{display:grid; gap:10px; margin-top:16px}
   @media(min-width:600px){ .packs{grid-template-columns:1fr 1fr} }
@@ -393,7 +394,7 @@ var I18N = {
     "page.facts": "باختصار",
     "page.notincluded": "اللي مش داخل",
     "page.repo": "الكود على GitHub",
-    "page.fullnote": "مهم تعرف: الكود منشور على GitHub بترخيص MIT، يعني تقدر تنزّله وتستخدمه بنفسك. اللي بتدفعه في «الكود الكامل» مش مقابل سرية — بتاخد بيه إذن استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل، و30 يوم دعم.",
+    "page.fullnote": "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه الترخيص باستخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل، و30 يوم دعم.",
     "fact.stack": "التقنية",
     "fact.pages": "الصفحات",
     "fact.licence": "الترخيص",
@@ -445,7 +446,7 @@ var I18N = {
     "page.facts": "At a glance",
     "page.notincluded": "Not included",
     "page.repo": "Code on GitHub",
-    "page.fullnote": "Worth knowing: the source is public on GitHub under MIT, so you can download and use it yourself. The Full code package is not about secrecy — it buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide, and 30 days of support.",
+    "page.fullnote": "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide, and 30 days of support.",
     "fact.stack": "Stack",
     "fact.pages": "Pages",
     "fact.licence": "Licence",
@@ -514,6 +515,7 @@ function previewActions(p, lang) {
     '<a class="btn btn-ghost" href="' + esc(p.demo_url) + '" target="_blank" rel="noopener">' + esc(t("card.demo", lang)) + "</a>" +
   "</div>";
   if (f(p, "demo_note", lang)) html += '<p class="note">' + esc(f(p, "demo_note", lang)) + "</p>";
+  if (f(p, "demo_login", lang)) html += '<p class="note demo-login">' + esc(f(p, "demo_login", lang)) + "</p>";
   return html;
 }
 
@@ -589,7 +591,7 @@ function renderProductPage(p, lang) {
       '<div class="panel">' +
         '<div class="sec-label">' + esc(t("page.packages", lang)) + "</div>" +
         packsHTML(p, lang, false) +
-        '<p class="note full-note">' + esc(t("page.fullnote", lang)) + "</p>" +
+        '<p class="note full-note">' + esc(f(p, "full_note", lang) || t("page.fullnote", lang)) + "</p>" +
         '<p class="note">' + esc(t("card.priceNote", lang)) + "</p>" +
       "</div>" +
     "</div>";
