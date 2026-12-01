@@ -186,7 +186,7 @@
     /* --------------------------- في الطريق --------------------------- */
     {
       slug: "school",
-      status: "soon", /* يتحوّل "live" أول ما صورة الكارت ترجع 200 */
+      status: "live",
       name_ar: "قالب موقع مدرسة",
       name_en: "School website template",
       category_ar: "قالب موقع",
@@ -215,8 +215,11 @@
       demo_note_en: "The demo runs on sample data and needs no sign-up.",
       demo_login_ar: "دخول الديمو: admin@demo.com (مدير المدرسة) أو parent@demo.com (ولي أمر)، كلمة السر demo1234.",
       demo_login_en: "Demo logins: admin@demo.com (school admin) or parent@demo.com (parent), password demo1234.",
-      thumbnail: "https://volex960.github.io/school/store/thumbnail-1200x900.png",
-      screenshots: ["https://volex960.github.io/school/store/thumbnail-1200x900.png"],
+      thumbnail: "https://volex960.github.io/school/store/thumbnail.png",
+      screenshots: [
+        "https://volex960.github.io/school/store/screenshot-home.png",
+        "https://volex960.github.io/school/store/screenshot-dashboard.png"
+      ],
       repo_url: "https://github.com/volex960/school",
       stack: "HTML · CSS · JavaScript",
       pages: 6,
@@ -260,7 +263,7 @@
     },
     {
       slug: "services",
-      status: "soon", /* يتحوّل "live" أول ما صورة الكارت ترجع 200 */
+      status: "live",
       name_ar: "قالب شركة خدمات",
       name_en: "Services company template",
       category_ar: "قالب موقع",
@@ -289,8 +292,11 @@
       demo_note_en: "The demo runs on sample data and needs no sign-up.",
       demo_login_ar: "دخول الديمو: admin@demo.com (مدير التشغيل) أو client@demo.com (عميل)، كلمة السر demo1234.",
       demo_login_en: "Demo logins: admin@demo.com (operations admin) or client@demo.com (client), password demo1234.",
-      thumbnail: "https://volex960.github.io/services/store/thumbnail-1200x900.png",
-      screenshots: ["https://volex960.github.io/services/store/thumbnail-1200x900.png"],
+      thumbnail: "https://volex960.github.io/services/store/thumbnail.png",
+      screenshots: [
+        "https://volex960.github.io/services/store/screenshot-home.png",
+        "https://volex960.github.io/services/store/screenshot-dashboard.png"
+      ],
       repo_url: "https://github.com/volex960/services",
       stack: "HTML · CSS · JavaScript",
       pages: 6,
