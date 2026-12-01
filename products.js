@@ -338,7 +338,83 @@
       }),
       order_message_ar: ORDER
     },
-    soon("clinic", "قالب عيادة ومركز طبي", "قالب موقع", "موقع عيادة: التخصصات والأطباء والمواعيد والتواصل.", "HTML · CSS · JavaScript", 5, "Clinic website template"),
+    {
+      slug: "clinic",
+      status: "live",
+      name_ar: "قالب عيادة ومركز طبي",
+      name_en: "Clinic website template",
+      category_ar: "قالب موقع",
+      category_en: "Website template",
+      tagline_ar: "موقع عيادة عربي كامل: ست صفحات، لوحة استقبال، وبوابة مريض، من غير أي مكتبة خارجية.",
+      tagline_en: "A complete Arabic clinic website: six pages, a reception dashboard and a patient portal, with no external libraries.",
+      bullets_ar: [
+        "ست صفحات: الرئيسية، التخصصات، الأطباء، حجز موعد، عن المركز، تواصل",
+        "لوحة استقبال: مواعيد اليوم مع بحث وإضافة، الأطباء وحِملهم، ملفات المرضى",
+        "بوابة مريض: الموعد القادم، سجل المواعيد، الروشتات، نتائج التحاليل، الفواتير",
+        "تسع تخصصات وستة أطباء بمواعيد كل طبيب، ونموذج حجز بأربع خانات",
+        "HTML وCSS وJavaScript خالص: مفيش jQuery ولا Bootstrap ولا خطوط CDN",
+        "أقل من ١ ميجابايت للقالب كامل مع الصور، وأي استضافة ساكنة تكفي"
+      ],
+      bullets_en: [
+        "Six pages: home, specialties, doctors, booking, about, contact",
+        "Reception dashboard: today's appointments with search and add, doctors and workload, patient files",
+        "Patient portal: next appointment, history, prescriptions, lab results, invoices",
+        "Nine specialties and six doctors with their schedules, plus a four-field booking form",
+        "Plain HTML, CSS and JavaScript: no jQuery, no Bootstrap, no CDN fonts",
+        "Under 1 MB for the whole template with images, on any static host"
+      ],
+      preview_url: "https://volex960.github.io/clinic/",
+      demo_url: "https://volex960.github.io/clinic/demo/",
+      demo_note_ar: "الديمو يعمل ببيانات وهمية ولا يحتاج تسجيل.",
+      demo_note_en: "The demo runs on sample data and needs no sign-up.",
+      demo_login_ar: "دخول الديمو: admin@demo.com (استقبال) أو patient@demo.com (مريض)، كلمة السر demo1234.",
+      demo_login_en: "Demo logins: admin@demo.com (reception) or patient@demo.com (patient), password demo1234.",
+      thumbnail: "https://volex960.github.io/clinic/store/thumbnail.png",
+      screenshots: [
+        "https://volex960.github.io/clinic/store/screenshot-home.png",
+        "https://volex960.github.io/clinic/store/screenshot-dashboard.png"
+      ],
+      repo_url: "https://github.com/volex960/clinic",
+      stack: "HTML · CSS · JavaScript",
+      pages: 6,
+      licence_ar: "ترخيص VIZORA التجاري ١٫٠: استخدام في موقع واحد، والتعديل مسموح داخل موقعك.",
+      licence_en: "VIZORA Commercial License v1.0: one site, edits allowed within your own site.",
+      not_included_ar: ["الاستضافة أو الدومين", "تعبئة بيانات العيادة الحقيقية: الديمو ببيانات وهمية"],
+      not_included_en: ["Hosting or a domain", "Filling in the clinic's real data: the demo runs on sample data"],
+      full_note_ar: "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه ترخيص استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل، و30 يوم دعم.",
+      full_note_en: "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide, and 30 days of support.",
+      tiers: tiers(450, 1000, {
+        standard: [
+          "ملفات الموقع كاملة، جاهزة للنشر على أي استضافة",
+          "دليل تركيب بالعربي خطوة بخطوة",
+          "تحديثات سنة كاملة",
+          "ترخيص لموقع واحد",
+          "دعم تركيب ٧ أيام"
+        ],
+        standard_en: [
+          "The full site files, ready to publish on any host",
+          "Arabic install guide, step by step",
+          "A full year of updates",
+          "Licence for one site",
+          "7 days of install support"
+        ],
+        full: [
+          "كل ملفات المصدر: HTML وCSS وJS والصور",
+          "دليل تعديل الكود",
+          "تحديثات سنة كاملة",
+          "حق التعديل والعمل للعملاء، مع ترخيص مكتوب باسمك",
+          "دعم ٣٠ يوم"
+        ],
+        full_en: [
+          "Every source file: HTML, CSS, JS and images",
+          "Code editing guide",
+          "A full year of updates",
+          "Rights to modify and use on client work, with a written licence in your name",
+          "30 days of support"
+        ]
+      }),
+      order_message_ar: ORDER
+    },
     soon("hotel", "قالب فندق ومنتجع", "قالب موقع", "موقع فندق: الغرف والمرافق ومعرض صور والحجز.", "HTML · CSS · JavaScript", 6, "Hotel and resort template"),
     soon("booking", "قالب موقع حجوزات", "قالب موقع", "موقع حجوزات: اختيار موعد وتأكيد وإدارة الحجوزات.", "HTML · CSS · JavaScript", 4, "Booking website template"),
     soon("reviews", "قالب موقع تقييمات ومراجعات", "قالب موقع", "موقع تقييمات: صفحات أماكن وتقييمات وترتيب.", "HTML · CSS · JavaScript", 4, "Reviews and ratings template"),
