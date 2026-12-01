@@ -472,7 +472,10 @@ function esc(s) {
   return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
 function orderText(p, tier, lang) {
-  var msg = f(p, "order_message", lang) || "مرحبًا VIZORA، عايز أشتري {product} — باقة «{package}» ({price} ج.م). ممكن تفاصيل الدفع؟";
+  var fallback = lang === "en"
+    ? "Hi VIZORA, I'd like to buy {product} — the \u201C{package}\u201D package ({price} EGP). What are the payment details?"
+    : "مرحبًا VIZORA، عايز أشتري {product} — باقة «{package}» ({price} ج.م). ممكن تفاصيل الدفع؟";
+  var msg = (lang === "en" ? p.order_message_en : p.order_message_ar) || fallback;
   return msg
     .replace(/\{product\}/g, f(p, "name", lang))
     .replace(/\{package\}/g, lang === "en" ? (tier.name_en || tier.name_ar) : tier.name_ar)
