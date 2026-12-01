@@ -638,6 +638,8 @@ function route() {
   var page = document.getElementById("view-product");
   if (m) {
     var p = PRODUCTS.filter(function (x) { return x.slug === m[1]; })[0];
+    /* صفحة منتج لسه مش لايف: نرجّعه للقايمة بدل ما نشحن صفحة بصور ناقصة وسعر */
+    if (p && p.status !== "live") p = null;
     if (p) {
       home.classList.add("hidden");
       page.classList.remove("hidden");
