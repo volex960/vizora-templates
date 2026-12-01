@@ -178,12 +178,160 @@
           "30 days of support"
         ]
       }),
+      full_note_ar: "مهم تعرف: كود القالب منشور على GitHub بترخيص MIT، يعني تقدر تنزّله وتستخدمه بنفسك. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه إذن استخدامه في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل، و30 يوم دعم.",
+      full_note_en: "Worth knowing: the template source is public on GitHub under MIT, so you can download and use it yourself. The Full code package is not about secrecy. It buys the licence to use it in client work, the packaged ZIP ready to hand over, the editing guide, and 30 days of support.",
       order_message_ar: ORDER
     },
 
     /* --------------------------- في الطريق --------------------------- */
-    soon("school", "قالب موقع مدرسة", "قالب موقع", "موقع مدرسة: أخبار وأنشطة ومعرض صور وصفحة تواصل.", "HTML · CSS · JavaScript", 5, "School website template"),
-    soon("services", "قالب شركة خدمات", "قالب موقع", "موقع شركة خدمات: الخدمات والأعمال وشهادة عملاء.", "HTML · CSS · JavaScript", 5, "Services company template"),
+    {
+      slug: "school",
+      status: "soon", /* يتحوّل "live" أول ما صورة الكارت ترجع 200 */
+      name_ar: "قالب موقع مدرسة",
+      name_en: "School website template",
+      category_ar: "قالب موقع",
+      category_en: "Website template",
+      tagline_ar: "موقع مدرسة عربي كامل: ست صفحات، لوحة إدارة، وبوابة ولي أمر، من غير أي مكتبة خارجية.",
+      tagline_en: "A complete Arabic school website: six pages, an admin dashboard and a parent portal, with no external libraries.",
+      bullets_ar: [
+        "ست صفحات: الرئيسية، عن الأكاديمية، المراحل، التسجيل والقبول، الأخبار، تواصل",
+        "لوحة إدارة للطلاب والحضور والرسوم، وبوابة ولي أمر للدرجات والمصروفات",
+        "HTML وCSS وJavaScript خالص: مفيش jQuery ولا Bootstrap ولا خطوط خارجية",
+        "RTL عربي، موبايل أولًا، أيقونات SVG مضمّنة وخطوط النظام",
+        "الألوان والخطوط في متغيّرات أول الملف، فتتظبط في دقيقة",
+        "صفحة ديمو بتدخل منها للوحتين بضغطة واحدة"
+      ],
+      bullets_en: [
+        "Six pages: home, about, stages, admissions, news, contact",
+        "Admin dashboard for students, attendance and fees, plus a parent portal",
+        "Plain HTML, CSS and JavaScript: no jQuery, no Bootstrap, no external fonts",
+        "RTL Arabic, mobile-first, inline SVG icons and system fonts",
+        "Colours and type in CSS variables at the top of the stylesheet",
+        "A demo page that opens both dashboards in one click"
+      ],
+      preview_url: "https://volex960.github.io/school/",
+      demo_url: "https://volex960.github.io/school/demo/",
+      demo_note_ar: "الديمو يعمل ببيانات وهمية ولا يحتاج تسجيل.",
+      demo_note_en: "The demo runs on sample data and needs no sign-up.",
+      demo_login_ar: "دخول الديمو: admin@demo.com (مدير المدرسة) أو parent@demo.com (ولي أمر)، كلمة السر demo1234.",
+      demo_login_en: "Demo logins: admin@demo.com (school admin) or parent@demo.com (parent), password demo1234.",
+      thumbnail: "https://volex960.github.io/school/store/thumbnail-1200x900.png",
+      screenshots: ["https://volex960.github.io/school/store/thumbnail-1200x900.png"],
+      repo_url: "https://github.com/volex960/school",
+      stack: "HTML · CSS · JavaScript",
+      pages: 6,
+      licence_ar: "ترخيص VIZORA التجاري ١٫٠: استخدام في موقع واحد، والتعديل مسموح داخل موقعك.",
+      licence_en: "VIZORA Commercial License v1.0: one site, edits allowed within your own site.",
+      not_included_ar: ["الاستضافة أو الدومين", "تعبئة بيانات المدرسة الحقيقية: الديمو ببيانات وهمية"],
+      not_included_en: ["Hosting or a domain", "Filling in the school's real data: the demo runs on sample data"],
+      full_note_ar: "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه ترخيص استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل، و30 يوم دعم.",
+      full_note_en: "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide, and 30 days of support.",
+      tiers: tiers(450, 1000, {
+        standard: [
+          "ملفات الموقع كاملة، جاهزة للنشر على أي استضافة",
+          "دليل تركيب بالعربي خطوة بخطوة",
+          "تحديثات سنة كاملة",
+          "ترخيص لموقع واحد",
+          "دعم تركيب ٧ أيام"
+        ],
+        standard_en: [
+          "The full site files, ready to publish on any host",
+          "Arabic install guide, step by step",
+          "A full year of updates",
+          "Licence for one site",
+          "7 days of install support"
+        ],
+        full: [
+          "كل ملفات المصدر: HTML وCSS وJS والصور",
+          "دليل تعديل الكود",
+          "تحديثات سنة كاملة",
+          "حق التعديل والعمل للعملاء، مع ترخيص مكتوب باسمك",
+          "دعم ٣٠ يوم"
+        ],
+        full_en: [
+          "Every source file: HTML, CSS, JS and images",
+          "Code editing guide",
+          "A full year of updates",
+          "Rights to modify and use on client work, with a written licence in your name",
+          "30 days of support"
+        ]
+      }),
+      order_message_ar: ORDER
+    },
+    {
+      slug: "services",
+      status: "soon", /* يتحوّل "live" أول ما صورة الكارت ترجع 200 */
+      name_ar: "قالب شركة خدمات",
+      name_en: "Services company template",
+      category_ar: "قالب موقع",
+      category_en: "Website template",
+      tagline_ar: "موقع شركة خدمات عربي كامل: ست صفحات، لوحة تشغيل، وبوابة عميل، من غير أي مكتبة خارجية.",
+      tagline_en: "A complete Arabic services-company website: six pages, an operations dashboard and a client portal, with no external libraries.",
+      bullets_ar: [
+        "ست صفحات: الرئيسية، خدماتنا، مشروعاتنا، من نحن، الباقات، تواصل",
+        "لوحة تشغيل للبلاغات والمواقع والفواتير، وبوابة عميل للبلاغات والتقارير",
+        "باقات وأسعار وجدول مقارنة جاهزين، ونموذج طلب عرض سعر",
+        "HTML وCSS وJavaScript خالص: مفيش مكتبات خارجية ولا خطوط مدفوعة",
+        "RTL عربي، موبايل أولًا، أيقونات SVG مضمّنة",
+        "صفحة ديمو بتدخل منها للوحتين بضغطة واحدة"
+      ],
+      bullets_en: [
+        "Six pages: home, services, projects, about, pricing, contact",
+        "Operations dashboard for tickets, sites and invoices, plus a client portal",
+        "Packages, prices and a comparison table ready to edit, with a quote request form",
+        "Plain HTML, CSS and JavaScript: no external libraries, no paid fonts",
+        "RTL Arabic, mobile-first, inline SVG icons",
+        "A demo page that opens both dashboards in one click"
+      ],
+      preview_url: "https://volex960.github.io/services/",
+      demo_url: "https://volex960.github.io/services/demo/",
+      demo_note_ar: "الديمو يعمل ببيانات وهمية ولا يحتاج تسجيل.",
+      demo_note_en: "The demo runs on sample data and needs no sign-up.",
+      demo_login_ar: "دخول الديمو: admin@demo.com (مدير التشغيل) أو client@demo.com (عميل)، كلمة السر demo1234.",
+      demo_login_en: "Demo logins: admin@demo.com (operations admin) or client@demo.com (client), password demo1234.",
+      thumbnail: "https://volex960.github.io/services/store/thumbnail-1200x900.png",
+      screenshots: ["https://volex960.github.io/services/store/thumbnail-1200x900.png"],
+      repo_url: "https://github.com/volex960/services",
+      stack: "HTML · CSS · JavaScript",
+      pages: 6,
+      licence_ar: "ترخيص VIZORA التجاري ١٫٠: استخدام في موقع واحد، والتعديل مسموح داخل موقعك.",
+      licence_en: "VIZORA Commercial License v1.0: one site, edits allowed within your own site.",
+      not_included_ar: ["الاستضافة أو الدومين", "تعبئة بيانات الشركة الحقيقية: الديمو ببيانات وهمية"],
+      not_included_en: ["Hosting or a domain", "Filling in the company's real data: the demo runs on sample data"],
+      full_note_ar: "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه ترخيص استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل، و30 يوم دعم.",
+      full_note_en: "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide, and 30 days of support.",
+      tiers: tiers(450, 1000, {
+        standard: [
+          "ملفات الموقع كاملة، جاهزة للنشر على أي استضافة",
+          "دليل تركيب بالعربي خطوة بخطوة",
+          "تحديثات سنة كاملة",
+          "ترخيص لموقع واحد",
+          "دعم تركيب ٧ أيام"
+        ],
+        standard_en: [
+          "The full site files, ready to publish on any host",
+          "Arabic install guide, step by step",
+          "A full year of updates",
+          "Licence for one site",
+          "7 days of install support"
+        ],
+        full: [
+          "كل ملفات المصدر: HTML وCSS وJS والصور",
+          "دليل تعديل الكود",
+          "تحديثات سنة كاملة",
+          "حق التعديل والعمل للعملاء، مع ترخيص مكتوب باسمك",
+          "دعم ٣٠ يوم"
+        ],
+        full_en: [
+          "Every source file: HTML, CSS, JS and images",
+          "Code editing guide",
+          "A full year of updates",
+          "Rights to modify and use on client work, with a written licence in your name",
+          "30 days of support"
+        ]
+      }),
+      order_message_ar: ORDER
+    },
     soon("clinic", "قالب عيادة ومركز طبي", "قالب موقع", "موقع عيادة: التخصصات والأطباء والمواعيد والتواصل.", "HTML · CSS · JavaScript", 5, "Clinic website template"),
     soon("hotel", "قالب فندق ومنتجع", "قالب موقع", "موقع فندق: الغرف والمرافق ومعرض صور والحجز.", "HTML · CSS · JavaScript", 6, "Hotel and resort template"),
     soon("booking", "قالب موقع حجوزات", "قالب موقع", "موقع حجوزات: اختيار موعد وتأكيد وإدارة الحجوزات.", "HTML · CSS · JavaScript", 4, "Booking website template"),
