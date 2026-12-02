@@ -437,6 +437,86 @@
       order_message_ar: ORDER
     },
 
+    {
+      slug: "blogger-courses",
+      status: "live",
+      name_ar: "قالب مدونة دورات مَسار",
+      name_en: "MASAR course-blog template",
+      category_ar: "قالب بلوجر",
+      category_en: "Blogger template",
+      tagline_ar: "قالب Blogger عربي لمدونة دورات أو أكاديمية صغيرة: واجهة، صفحة دورة بمنهج أسبوعي، تصنيفات، صفحة مدرب، وصفحة تواصل، في ملف قالب واحد بلا مكتبات خارجية.",
+      tagline_en: "An Arabic Blogger theme for a course blog or small academy: a home page, a course page with a weekly outline, categories, an instructor page and a contact page, in a single theme file with no external libraries.",
+      bullets_ar: [
+        "صفحة رئيسية بقسم تعريفي وبطاقات دورات (المستوى، المدة، السعر)",
+        "صفحة دورة بمنهج أسبوعي وقائمة «ما لا تشمله الدورة» وسياسة استرداد",
+        "تصنيفات تعمل على صفحات الوسم في Blogger، وصفحة مدرب مستقلة، وصفحة تواصل",
+        "ملف قالب واحد بلا JavaScript ولا مكتبات خارجية ولا خطوط CDN: CSS فقط",
+        "RTL كامل ومتجاوب: اتقاس على 1440 و390 بكسل بلا تمرير أفقي",
+        "مستورد ومفحوص على مدونة Blogger حقيقية: الواجهة وصفحة دورة وصفحة وسم"
+      ],
+      bullets_en: [
+        "A home page with an intro section and course cards (level, duration, price)",
+        "A course page with a weekly outline, a what-is-not-included list and a refund policy",
+        "Categories that work on Blogger label pages, a standalone instructor page and a contact page",
+        "One theme file with no JavaScript, no external libraries and no CDN fonts: CSS only",
+        "Fully RTL and responsive: measured at 1440 and 390 pixels with no horizontal scroll",
+        "Imported and checked on a real Blogger blog: the home page, a course page and a label page"
+      ],
+      preview_url: "https://vizora-masar-demo.blogspot.com/",
+      demo_url: "https://volex960.github.io/blogger-courses/",
+      demo_note_ar: "الديمو مدونة Blogger حقيقية عليها القالب، فيها مشاركة واحدة، وبيانات المدربين والتقييمات والأسعار وشروط الاسترداد خيالية ومعلَّمة على الصفحة. اللينك التاني عرض تصميمي على GitHub Pages للتصميم فقط، وصفحات المدرب والتواصل موجودة فيه بس.",
+      demo_note_en: "The demo is a real Blogger blog running the theme, with a single post; the instructors, ratings, prices and refund terms in it are fictional and labelled on the page. The second link is a design preview on GitHub Pages only, and the instructor and contact pages exist there only.",
+      thumbnail: "https://volex960.github.io/blogger-courses/store/thumbnail.png",
+      screenshots: [
+        "https://volex960.github.io/blogger-courses/store/screenshot-home.png",
+        "https://volex960.github.io/blogger-courses/store/screenshot-dashboard.png"
+      ],
+      repo_url: "https://github.com/volex960/blogger-courses",
+      stack: "Blogger XML · CSS",
+      pages: 5,
+      licence_ar: "ترخيص VIZORA التجاري ١٫٠: مدونة واحدة، والتعديل مسموح داخل مدونتك، ونسخة لكل مدونة إضافية.",
+      licence_en: "VIZORA Commercial License v1.0: one blog, edits allowed within your own blog, and a copy for each extra blog.",
+      not_included_ar: [
+        "كتابة الدورات أو رفع محتوى المدونة أو دومين مخصص",
+        "منصة تعلّم: مفيش تسجيل متدربين ولا دفع إلكتروني ولا شهادات ولا تتبّع تقدّم",
+        "نموذج التواصل مش بيبعت لأي بريد، وصفحات المدرب والتواصل موجودة كعرض تصميمي بس"
+      ],
+      not_included_en: [
+        "Writing your courses, filling the blog with content, or a custom domain",
+        "Any learning platform: no student enrolment, no online payment, no certificates and no progress tracking",
+        "The contact form sends nothing, and the instructor and contact pages exist as a design preview only"
+      ],
+      full_note_ar: "مهم تعرف: ملفات القالب منشورة على GitHub وتقدر تشوفها قبل ما تشتري، واللي بتدفعه مش مقابل سرية. الباقة الكاملة بتديك نفس ملف القالب والتحديثات، مع حق تعديل أوسع للعملاء حسب الترخيص، وبنسخة لكل مدونة.",
+      full_note_en: "Worth knowing: the theme files are public on GitHub, so you can read them before you buy, and the price is not paying for secrecy. Full code gives you the same theme file and updates, with wider editing rights for client work under the licence, and a copy for each blog.",
+      tiers: tiers(350, 750, {
+        standard: [
+          "ملف القالب masar-courses.xml جاهز للاستعادة في Blogger",
+          "دليل تركيب بالعربي خطوة بخطوة، وفيه إزالة أدوات Blogger الافتراضية اللي بتفضل بعد الاستيراد",
+          "تحديثات سنة كاملة من تاريخ الشراء عبر بريد الشراء",
+          "ترخيص VIZORA التجاري ١٫٠ لمدونة واحدة",
+          "تعديل ملفات القالب (XML وCSS والصور) داخل مدونتك"
+        ],
+        standard_en: [
+          "masar-courses.xml, ready to restore in Blogger",
+          "Arabic install guide, step by step, including removing the default Blogger gadgets that stay after the import",
+          "A full year of updates from the purchase date, through the purchase email",
+          "VIZORA Commercial License v1.0 for one blog",
+          "Editing the theme files (XML, CSS and images) within your own blog"
+        ],
+        full: [
+          "كل اللي في باقة «جاهز للتركيب»",
+          "نفس تحديثات السنة الكاملة",
+          "حق تعديل أوسع للعملاء حسب الترخيص، وبنسخة لكل مدونة"
+        ],
+        full_en: [
+          "Everything in Ready to install",
+          "The same full year of updates",
+          "Wider editing rights for client work under the licence, with a copy for each blog"
+        ]
+      }),
+      order_message_ar: ORDER
+    },
+
     /* --------------------------- في الطريق --------------------------- */
     {
       slug: "school",
@@ -670,7 +750,6 @@
       order_message_ar: ORDER
     },
     soon("blogger-magazine", "قالب بلوجر مجلة", "قالب بلوجر", "قالب بلوجر لمجلة: أقسام ومقالات مميزة وتحميل سريع.", "Blogger XML", 3, "Blogger magazine theme"),
-    soon("blogger-courses", "قالب بلوجر كورسات", "قالب بلوجر", "قالب بلوجر لكورسات: دروس مرتبة ووصف وتسجيل.", "Blogger XML", 3, "Blogger courses theme"),
     soon("wp-business", "قالب ووردبريس شركة", "قالب ووردبريس", "قالب ووردبريس لشركة: صفحات جاهزة وتخصيص من لوحة التحكم.", "WordPress", 6, "WordPress business theme"),
     soon("php-inventory", "نظام مخازن PHP", "نظام ويب", "نظام مخازن: أصناف وحركة وتقارير.", "PHP · MySQL", 5, "PHP inventory system"),
     soon("laravel-lms", "منصة كورسات Laravel", "منصة ويب", "منصة تعليم: كورسات ودروس وطلاب.", "Laravel · MySQL", 8, "Laravel LMS platform")
