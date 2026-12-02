@@ -26,16 +26,14 @@
   var STANDARD_INCLUDES = [
     "ملفات جاهزة للتركيب",
     "دليل تركيب بالعربي",
-    "تحديثات سنة كاملة",
     "ترخيص لموقع واحد",
-    "دعم تركيب ٧ أيام"
+    "التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده"
   ];
   var FULL_INCLUDES = [
     "كل ملفات المصدر",
     "دليل تعديل الكود",
-    "تحديثات سنة كاملة",
     "حق التعديل والعمل للعملاء",
-    "دعم ٣٠ يوم"
+    "التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده"
   ];
   var ORDER = "مرحبًا VIZORA، عايز أشتري {product} — باقة «{package}» ({price} ج.م). ممكن تفاصيل الدفع؟";
 
@@ -53,9 +51,8 @@
         includes_en: opts.standard_en || [
           "Install-ready files",
           "Arabic install guide",
-          "A full year of updates",
           "Licence for one site",
-          "7 days of install support"
+          "What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing"
         ]
       },
       {
@@ -68,9 +65,8 @@
         includes_en: opts.full_en || [
           "Every source file",
           "Code editing guide",
-          "A full year of updates",
           "Rights to modify and use on client work",
-          "30 days of support"
+          "What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing"
         ]
       }
     ];
@@ -152,34 +148,30 @@
         standard: [
           "ملف theme.xml جاهز ترفعه على بلوجر من «نسخ احتياطي / استعادة»",
           "دليل تركيب بالعربي خطوة بخطوة",
-          "تحديثات سنة كاملة",
           "استخدام على أي عدد من المدونات (الترخيص MIT)",
-          "دعم تركيب ٧ أيام"
+          "التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده",
         ],
         standard_en: [
           "theme.xml, ready to upload from Blogger's Backup / Restore",
           "Arabic install guide, step by step",
-          "A full year of updates",
           "Use on any number of blogs (MIT licence)",
-          "7 days of install support"
+          "What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing",
         ],
         full: [
           "ملفات ZIP جاهزة للتسليم لعميلك",
           "كل ملفات المصدر: القالب + assets + سكربت الاستيراد + سكربت البناء",
           "دليل التركيب ودليل تعديل الكود، بالعربي",
-          "تحديثات سنة كاملة",
-          "دعم ٣٠ يوم"
+          "التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده",
         ],
         full_en: [
           "A packaged ZIP ready to hand over to your client",
           "Every source file: theme, assets, import script, build script",
           "Arabic install guide and code editing guide",
-          "A full year of updates",
-          "30 days of support"
+          "What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing",
         ]
       }),
-      full_note_ar: "مهم تعرف: كود القالب منشور على GitHub بترخيص MIT، يعني تقدر تنزّله وتعدّله وتستخدمه في شغل عملائك من غير ما تدفع حاجة. اللي بتدفعه في «الكود الكامل» هو التغليف والوقت: ملفات ZIP جاهزة للتسليم لعميلك، دليل تركيب ودليل تعديل بالعربي، تحديثات سنة كاملة، و30 يوم دعم.",
-      full_note_en: "Worth knowing: the template source is public on GitHub under MIT, so you can download it, edit it and use it on client work without paying anything. The Full code package sells the packaging and the time: a ZIP ready to hand to your client, the Arabic install guide and editing guide, a full year of updates, and 30 days of support.",
+      full_note_ar: "مهم تعرف: كود القالب منشور على GitHub بترخيص MIT، يعني تقدر تنزّله وتعدّله وتستخدمه في شغل عملائك من غير ما تدفع حاجة. اللي بتدفعه في «الكود الكامل» هو التغليف والوقت: ملفات ZIP جاهزة للتسليم لعميلك، دليل تركيب ودليل تعديل بالعربي. اللي بتاخده هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده.",
+      full_note_en: "Worth knowing: the template source is public on GitHub under MIT, so you can download it, edit it and use it on client work without paying anything. The Full code package sells the packaging and the time: a ZIP ready to hand to your client, the Arabic install guide and editing guide. What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing.",
       order_message_ar: ORDER
     },
 
@@ -232,36 +224,32 @@
         "Hosting or a domain",
         "The dashboards and booking run on in-browser sample data: no database, no live booking engine, no payment gateway, and the booking form only shows a success message"
       ],
-      full_note_ar: "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه ترخيص استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل، و30 يوم دعم.",
-      full_note_en: "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide, and 30 days of support.",
+      full_note_ar: "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه ترخيص استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل. اللي بتاخده هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده.",
+      full_note_en: "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide. What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing.",
       tiers: tiers(450, 1000, {
         standard: [
           "ملفات الموقع كاملة، جاهزة للنشر على أي استضافة",
           "دليل تركيب بالعربي خطوة بخطوة",
-          "تحديثات سنة كاملة",
           "ترخيص لموقع واحد",
-          "دعم تركيب ٧ أيام"
+          "التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده",
         ],
         standard_en: [
           "The full site files, ready to publish on any host",
           "Arabic install guide, step by step",
-          "A full year of updates",
           "Licence for one site",
-          "7 days of install support"
+          "What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing",
         ],
         full: [
           "كل ملفات المصدر: HTML وCSS وJS والصور",
           "دليل تعديل الكود",
-          "تحديثات سنة كاملة",
           "حق التعديل والعمل للعملاء، مع ترخيص مكتوب باسمك",
-          "دعم ٣٠ يوم"
+          "التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده",
         ],
         full_en: [
           "Every source file: HTML, CSS, JS and images",
           "Code editing guide",
-          "A full year of updates",
           "Rights to modify and use on client work, with a written licence in your name",
-          "30 days of support"
+          "What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing",
         ]
       }),
       order_message_ar: ORDER
@@ -316,36 +304,32 @@
         "Hosting or a domain",
         "No server and no database: bookings are saved in the browser only and are not sent to the salon, double booking on the same slot between different visitors is not prevented, and there is no payment gateway and no automatic reminders"
       ],
-      full_note_ar: "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه ترخيص استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل، و30 يوم دعم.",
-      full_note_en: "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide, and 30 days of support.",
+      full_note_ar: "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه ترخيص استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل. اللي بتاخده هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده.",
+      full_note_en: "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide. What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing.",
       tiers: tiers(450, 1000, {
         standard: [
           "ملفات الموقع كاملة، جاهزة للنشر على أي استضافة",
           "دليل تركيب بالعربي خطوة بخطوة",
-          "تحديثات سنة كاملة",
           "ترخيص لموقع واحد",
-          "دعم تركيب ٧ أيام"
+          "التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده",
         ],
         standard_en: [
           "The full site files, ready to publish on any host",
           "Arabic install guide, step by step",
-          "A full year of updates",
           "Licence for one site",
-          "7 days of install support"
+          "What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing",
         ],
         full: [
           "كل ملفات المصدر: HTML وCSS وJS والصور",
           "دليل تعديل الكود",
-          "تحديثات سنة كاملة",
           "حق التعديل والعمل للعملاء، مع ترخيص مكتوب باسمك",
-          "دعم ٣٠ يوم"
+          "التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده",
         ],
         full_en: [
           "Every source file: HTML, CSS, JS and images",
           "Code editing guide",
-          "A full year of updates",
           "Rights to modify and use on client work, with a written licence in your name",
-          "30 days of support"
+          "What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing",
         ]
       }),
       order_message_ar: ORDER
@@ -402,36 +386,32 @@
         "Hosting or a domain",
         "No server and no database: reviews are saved in the browser only, the average rating is not actually computed (the numbers written into the pages are fixed), the review form validates and shows a success message but sends nothing, and there are no real user accounts and no photo uploads with reviews"
       ],
-      full_note_ar: "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه ترخيص استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل، و30 يوم دعم.",
-      full_note_en: "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide, and 30 days of support.",
+      full_note_ar: "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه ترخيص استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل. اللي بتاخده هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده.",
+      full_note_en: "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide. What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing.",
       tiers: tiers(450, 1000, {
         standard: [
           "ملفات الموقع كاملة، جاهزة للنشر على أي استضافة",
           "دليل تركيب بالعربي خطوة بخطوة",
-          "تحديثات سنة كاملة",
           "ترخيص لموقع واحد",
-          "دعم تركيب ٧ أيام"
+          "التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده",
         ],
         standard_en: [
           "The full site files, ready to publish on any host",
           "Arabic install guide, step by step",
-          "A full year of updates",
           "Licence for one site",
-          "7 days of install support"
+          "What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing",
         ],
         full: [
           "كل ملفات المصدر: HTML وCSS وJS والصور",
           "دليل تعديل الكود",
-          "تحديثات سنة كاملة",
           "حق التعديل والعمل للعملاء، مع ترخيص مكتوب باسمك",
-          "دعم ٣٠ يوم"
+          "التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده",
         ],
         full_en: [
           "Every source file: HTML, CSS, JS and images",
           "Code editing guide",
-          "A full year of updates",
           "Rights to modify and use on client work, with a written licence in your name",
-          "30 days of support"
+          "What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing",
         ]
       }),
       order_message_ar: ORDER
@@ -560,36 +540,32 @@
       licence_en: "VIZORA Commercial License v1.0: one site, edits allowed within your own site.",
       not_included_ar: ["الاستضافة أو الدومين", "تعبئة بيانات المدرسة الحقيقية: الديمو ببيانات وهمية"],
       not_included_en: ["Hosting or a domain", "Filling in the school's real data: the demo runs on sample data"],
-      full_note_ar: "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه ترخيص استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل، و30 يوم دعم.",
-      full_note_en: "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide, and 30 days of support.",
+      full_note_ar: "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه ترخيص استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل. اللي بتاخده هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده.",
+      full_note_en: "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide. What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing.",
       tiers: tiers(450, 1000, {
         standard: [
           "ملفات الموقع كاملة، جاهزة للنشر على أي استضافة",
           "دليل تركيب بالعربي خطوة بخطوة",
-          "تحديثات سنة كاملة",
           "ترخيص لموقع واحد",
-          "دعم تركيب ٧ أيام"
+          "التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده",
         ],
         standard_en: [
           "The full site files, ready to publish on any host",
           "Arabic install guide, step by step",
-          "A full year of updates",
           "Licence for one site",
-          "7 days of install support"
+          "What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing",
         ],
         full: [
           "كل ملفات المصدر: HTML وCSS وJS والصور",
           "دليل تعديل الكود",
-          "تحديثات سنة كاملة",
           "حق التعديل والعمل للعملاء، مع ترخيص مكتوب باسمك",
-          "دعم ٣٠ يوم"
+          "التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده",
         ],
         full_en: [
           "Every source file: HTML, CSS, JS and images",
           "Code editing guide",
-          "A full year of updates",
           "Rights to modify and use on client work, with a written licence in your name",
-          "30 days of support"
+          "What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing",
         ]
       }),
       order_message_ar: ORDER
@@ -637,36 +613,32 @@
       licence_en: "VIZORA Commercial License v1.0: one site, edits allowed within your own site.",
       not_included_ar: ["الاستضافة أو الدومين", "تعبئة بيانات الشركة الحقيقية: الديمو ببيانات وهمية"],
       not_included_en: ["Hosting or a domain", "Filling in the company's real data: the demo runs on sample data"],
-      full_note_ar: "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه ترخيص استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل، و30 يوم دعم.",
-      full_note_en: "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide, and 30 days of support.",
+      full_note_ar: "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه ترخيص استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل. اللي بتاخده هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده.",
+      full_note_en: "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide. What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing.",
       tiers: tiers(450, 1000, {
         standard: [
           "ملفات الموقع كاملة، جاهزة للنشر على أي استضافة",
           "دليل تركيب بالعربي خطوة بخطوة",
-          "تحديثات سنة كاملة",
           "ترخيص لموقع واحد",
-          "دعم تركيب ٧ أيام"
+          "التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده",
         ],
         standard_en: [
           "The full site files, ready to publish on any host",
           "Arabic install guide, step by step",
-          "A full year of updates",
           "Licence for one site",
-          "7 days of install support"
+          "What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing",
         ],
         full: [
           "كل ملفات المصدر: HTML وCSS وJS والصور",
           "دليل تعديل الكود",
-          "تحديثات سنة كاملة",
           "حق التعديل والعمل للعملاء، مع ترخيص مكتوب باسمك",
-          "دعم ٣٠ يوم"
+          "التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده",
         ],
         full_en: [
           "Every source file: HTML, CSS, JS and images",
           "Code editing guide",
-          "A full year of updates",
           "Rights to modify and use on client work, with a written licence in your name",
-          "30 days of support"
+          "What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing",
         ]
       }),
       order_message_ar: ORDER
@@ -714,36 +686,32 @@
       licence_en: "VIZORA Commercial License v1.0: one site, edits allowed within your own site.",
       not_included_ar: ["الاستضافة أو الدومين", "تعبئة بيانات العيادة الحقيقية: الديمو ببيانات وهمية"],
       not_included_en: ["Hosting or a domain", "Filling in the clinic's real data: the demo runs on sample data"],
-      full_note_ar: "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه ترخيص استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل، و30 يوم دعم.",
-      full_note_en: "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide, and 30 days of support.",
+      full_note_ar: "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه ترخيص استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل. اللي بتاخده هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده.",
+      full_note_en: "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide. What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing.",
       tiers: tiers(450, 1000, {
         standard: [
           "ملفات الموقع كاملة، جاهزة للنشر على أي استضافة",
           "دليل تركيب بالعربي خطوة بخطوة",
-          "تحديثات سنة كاملة",
           "ترخيص لموقع واحد",
-          "دعم تركيب ٧ أيام"
+          "التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده",
         ],
         standard_en: [
           "The full site files, ready to publish on any host",
           "Arabic install guide, step by step",
-          "A full year of updates",
           "Licence for one site",
-          "7 days of install support"
+          "What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing",
         ],
         full: [
           "كل ملفات المصدر: HTML وCSS وJS والصور",
           "دليل تعديل الكود",
-          "تحديثات سنة كاملة",
           "حق التعديل والعمل للعملاء، مع ترخيص مكتوب باسمك",
-          "دعم ٣٠ يوم"
+          "التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده",
         ],
         full_en: [
           "Every source file: HTML, CSS, JS and images",
           "Code editing guide",
-          "A full year of updates",
           "Rights to modify and use on client work, with a written licence in your name",
-          "30 days of support"
+          "What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing",
         ]
       }),
       order_message_ar: ORDER
