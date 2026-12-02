@@ -153,14 +153,14 @@
           "ملف theme.xml جاهز ترفعه على بلوجر من «نسخ احتياطي / استعادة»",
           "دليل تركيب بالعربي خطوة بخطوة",
           "تحديثات سنة كاملة",
-          "ترخيص لموقع واحد",
+          "استخدام على أي عدد من المدونات (الترخيص MIT)",
           "دعم تركيب ٧ أيام"
         ],
         standard_en: [
           "theme.xml, ready to upload from Blogger's Backup / Restore",
           "Arabic install guide, step by step",
           "A full year of updates",
-          "Licence for one site",
+          "Use on any number of blogs (MIT licence)",
           "7 days of install support"
         ],
         full: [
