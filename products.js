@@ -716,8 +716,90 @@
       }),
       order_message_ar: ORDER
     },
+    {
+      slug: "wp-business",
+      status: "live",
+      demo_label_ar: "جرّب القالب",
+      demo_label_en: "Try the theme",
+      name_ar: "VIZORA Business — قالب ووردبريس لموقع شركة خدمات",
+      name_en: "VIZORA Business — WordPress theme for a services company",
+      category_ar: "قالب ووردبريس",
+      category_en: "WordPress theme",
+      tagline_ar: "قالب ووردبريس عربي لموقع شركة خدمات أو استشارات: واجهة بأقسام، صفحة داخلية، مقالة، صفحة تواصل بقالب مخصص، وصفحة 404. مبني ليعمل على ووردبريس عادي، ومُختبَر على ووردبريس حقيقي.",
+      tagline_en: "An Arabic WordPress theme for a services company or consultancy: a sectioned home page, an inner page, an article, a contact page with its own template, and a 404 page. Built to run on stock WordPress and tested on a real install.",
+      bullets_ar: [
+        "واجهة قابلة للتعديل من المظهر ← تخصيص، بلا لمس الكود",
+        "صفحة تواصل بقالب خاص: نموذج في عمود وبيانات اتصال في عمود آخر، وتتحوّل لعمود واحد على الجوال",
+        "مقالة وصفحة داخلية بتنسيق عربي مريح للقراءة، بلا حشو بصري",
+        "صفحة 404 عربية بروابط عودة بدل رسالة إنجليزية جافة",
+        "بلا مكتبات خارجية: لا jQuery إضافي ولا خطوط أو صور من نطاقات أخرى",
+        "مُختبَر على ووردبريس حقيقي عند 1440 و390 بكسل بلا تمرير أفقي"
+      ],
+      bullets_en: [
+        "The home hero is edited from Appearance → Customize, without touching code",
+        "A contact page with its own template: form in one column and contact details in another, collapsing to one column on phones",
+        "An article and an inner page with comfortable Arabic reading typography and no visual clutter",
+        "An Arabic 404 page with links back instead of a bare English message",
+        "No external libraries: no extra jQuery, no fonts or images from other domains",
+        "Tested on a real WordPress install at 1440 and 390 pixels with no horizontal scroll"
+      ],
+      preview_url: "https://volex960.github.io/wp-business/",
+      demo_url: "https://playground.wordpress.net/?blueprint-url=https://volex960.github.io/wp-business/blueprint.json",
+      demo_note_ar: "زر «جرّب القالب» بيفتح ووردبريس حقيقي في متصفحك بحساب مدير وبلا استضافة، وينشئ محتوى تجريبيًا. كل الأسماء والأرقام والمواعيد في العرض بيانات خيالية.",
+      demo_note_en: "The try-it button opens a real WordPress install in your browser with an admin account and no hosting, and creates demo content. Every name, number and date in the demo is fictional.",
+      thumbnail: "https://volex960.github.io/wp-business/store/thumbnail.png",
+      screenshots: [
+        "https://volex960.github.io/wp-business/store/screenshot-home.png",
+        "https://volex960.github.io/wp-business/store/screenshot-dashboard.png",
+        "https://volex960.github.io/wp-business/store/screenshot-post.png",
+        "https://volex960.github.io/wp-business/store/screenshot-mobile-home.png",
+        "https://volex960.github.io/wp-business/store/screenshot-mobile-contact.png"
+      ],
+      repo_url: "https://github.com/volex960/wp-business",
+      stack: "WordPress · PHP",
+      pages: 5,
+      licence_ar: "ترخيص VIZORA التجاري ١٫٠: استخدام لموقع ووردبريس واحد، تعديل حر، بلا إعادة بيع.",
+      licence_en: "VIZORA Commercial License v1.0: one WordPress site, free to edit, no resale.",
+      not_included_ar: [
+        "سلة أو دفع أو بيع منتجات: القالب موقع تعريفي لشركة، مش متجر",
+        "نموذج التواصل واجهة فقط ولا يرسل بريدًا: اربطه ببريدك أو بإضافة نماذج مثل Contact Form 7",
+        "لا تحديثات مجدولة ولا فترة دعم؛ أي دعم أو تعديل لاحق يُتفق عليه كتابةً"
+      ],
+      not_included_en: [
+        "No cart, payment or product selling: this is a company profile site, not a store",
+        "The contact form is a UI mockup and sends nothing: connect it to your email or a forms plugin such as Contact Form 7",
+        "No scheduled updates and no support period; any later support or edit is agreed in writing"
+      ],
+      full_note_ar: "مهم تعرف: كود القالب منشور على GitHub بشكل عام، واللي بتدفعه هو الترخيص وحزمة التركيب والدليل — مش مقابل حصرية. التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده.",
+      full_note_en: "Worth knowing: the theme code is public on GitHub; what you pay for is the licence, the install package and the guide, not exclusivity. What you get is the files and the guide as they are at purchase, and any later support or edit is agreed separately in writing.",
+      tiers: [
+        {
+          id: "standard",
+          name_ar: "حزمة التركيب",
+          name_en: "Install package",
+          price_egp: 750,
+          price_usd: Math.round(750 / RATE),
+          includes_ar: [
+            "vizora-business.zip جاهز للرفع من لوحة تحكم ووردبريس: المظهر ← القوالب ← أضف جديد ← رفع القالب",
+            "دليل تركيب بالعربية، وفيه خطوات القوائم والروابط الدائمة وقالب صفحة التواصل",
+            "ترخيص VIZORA التجاري ١٫٠ لموقع ووردبريس واحد: تعديل حر، بلا إعادة بيع",
+            "يعمل على ووردبريس ٦٫٤ وأحدث وPHP ٧٫٤ وأحدث",
+            "التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده"
+          ],
+          includes_en: [
+            "vizora-business.zip, ready to upload from the WordPress dashboard: Appearance → Themes → Add New → Upload Theme",
+            "Arabic install guide covering the menus, permalinks and the contact page template",
+            "VIZORA Commercial License v1.0 for one WordPress site: free to edit, no resale",
+            "Runs on WordPress 6.4+ and PHP 7.4+",
+            "What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing"
+          ]
+        }
+      ],
+      order_message_ar: "مرحبًا VIZORA، عايز أشتري {product} — «{package}» ({price} ج.م). ممكن تفاصيل الدفع؟",
+      order_message_en: "Hi VIZORA, I'd like to buy {product} — the “{package}” ({price} EGP). What are the payment details?"
+    },
+
     soon("blogger-magazine", "قالب بلوجر مجلة", "قالب بلوجر", "قالب بلوجر لمجلة: أقسام ومقالات مميزة وتحميل سريع.", "Blogger XML", 3, "Blogger magazine theme"),
-    soon("wp-business", "قالب ووردبريس شركة", "قالب ووردبريس", "قالب ووردبريس لشركة: صفحات جاهزة وتخصيص من لوحة التحكم.", "WordPress", 6, "WordPress business theme"),
     soon("php-inventory", "نظام مخازن PHP", "نظام ويب", "نظام مخازن: أصناف وحركة وتقارير.", "PHP · MySQL", 5, "PHP inventory system"),
     soon("laravel-lms", "منصة كورسات Laravel", "منصة ويب", "منصة تعليم: كورسات ودروس وطلاب.", "Laravel · MySQL", 8, "Laravel LMS platform")
   ];
