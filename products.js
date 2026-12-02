@@ -267,6 +267,90 @@
       order_message_ar: ORDER
     },
 
+    {
+      slug: "booking",
+      status: "live",
+      name_ar: "قالب موقع حجز صالون لوميير",
+      name_en: "LUMIÈRE beauty lounge booking template",
+      category_ar: "قالب موقع",
+      category_en: "Website template",
+      tagline_ar: "موقع حجز عربي كامل لصالون أو مركز تجميل: خمس صفحات، صفحة حجز بمواعيد حقيقية، لوحة إدارة، وبوابة عميلة، من غير أي مكتبة خارجية.",
+      tagline_en: "A complete Arabic booking website for a salon or beauty lounge: five pages with a working appointment flow, an admin dashboard and a client portal, with no external libraries.",
+      bullets_ar: [
+        "خمس صفحات: الرئيسية، الخدمات والأسعار، الفريق، احجزي موعدك، تواصل",
+        "صفحة حجز كاملة: الخدمة والأخصائية والتاريخ، ثم ١٩ فتحة زمنية، مع ملخّص حيّ للسعر والمدة قبل التأكيد",
+        "ست خدمات بأسعارها ومدتها في ثلاث مجموعات (شعر، أظافر، وجه)، وأربع أخصائيات بملف ومواعيد لكل واحدة",
+        "لوحة إدارة: جدول مواعيد اليوم بالساعة، حجوزات وإشغال وإيراد متوقع وإلغاءات، حمل الأخصائيات، جدول حجوزات ببحث وإضافة",
+        "بوابة عميلة: الموعد القادم، نقاط الولاء، سجل الزيارات، وإعادة الحجز بضغطة",
+        "HTML وCSS وJavaScript خالص: مفيش jQuery ولا Bootstrap ولا خطوط خارجية، والأيقونات SVG مضمّنة"
+      ],
+      bullets_en: [
+        "Five pages: home, services and prices, team, book an appointment, contact",
+        "A full booking page: service, stylist and date, then 19 time slots, with a live price and duration summary before you confirm",
+        "Six services with prices and durations in three groups (hair, nails, face), and four stylists with a profile and schedule each",
+        "Admin dashboard: today's schedule by the hour, bookings, occupancy, expected revenue and cancellations, stylist workload, and a bookings table with search and add",
+        "Client portal: next appointment, loyalty points, visit history, and rebooking in one click",
+        "Plain HTML, CSS and JavaScript: no jQuery, no Bootstrap, no external fonts, inline SVG icons"
+      ],
+      preview_url: "https://volex960.github.io/booking/",
+      demo_url: "https://volex960.github.io/booking/demo/",
+      demo_note_ar: "الديمو على صالون لوميير ببيانات وهمية ولا يحتاج تسجيل.",
+      demo_note_en: "The demo runs the Lumière salon on sample data and needs no sign-up.",
+      demo_login_ar: "دخول الديمو: admin@demo.com (مديرة الصالون) أو client@demo.com (عميلة)، كلمة السر demo1234.",
+      demo_login_en: "Demo logins: admin@demo.com (salon manager) or client@demo.com (client), password demo1234.",
+      thumbnail: "https://volex960.github.io/booking/store/thumbnail.png",
+      screenshots: [
+        "https://volex960.github.io/booking/store/screenshot-home.png",
+        "https://volex960.github.io/booking/store/screenshot-dashboard.png"
+      ],
+      repo_url: "https://github.com/volex960/booking",
+      stack: "HTML · CSS · JavaScript",
+      pages: 5,
+      licence_ar: "ترخيص VIZORA التجاري ١٫٠: استخدام في موقع واحد، والتعديل مسموح داخل موقعك.",
+      licence_en: "VIZORA Commercial License v1.0: one site, edits allowed within your own site.",
+      not_included_ar: [
+        "الاستضافة أو الدومين",
+        "من غير خادم ولا قاعدة بيانات: الحجوزات بتتحفظ في المتصفح بس ومش بتوصل للصالون، ومفيش منع للحجز المزدوج على نفس الفتحة بين زائرين مختلفين، ولا بوابة دفع ولا رسائل تذكير تلقائية"
+      ],
+      not_included_en: [
+        "Hosting or a domain",
+        "No server and no database: bookings are saved in the browser only and are not sent to the salon, double booking on the same slot between different visitors is not prevented, and there is no payment gateway and no automatic reminders"
+      ],
+      full_note_ar: "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه ترخيص استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل، و30 يوم دعم.",
+      full_note_en: "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide, and 30 days of support.",
+      tiers: tiers(450, 1000, {
+        standard: [
+          "ملفات الموقع كاملة، جاهزة للنشر على أي استضافة",
+          "دليل تركيب بالعربي خطوة بخطوة",
+          "تحديثات سنة كاملة",
+          "ترخيص لموقع واحد",
+          "دعم تركيب ٧ أيام"
+        ],
+        standard_en: [
+          "The full site files, ready to publish on any host",
+          "Arabic install guide, step by step",
+          "A full year of updates",
+          "Licence for one site",
+          "7 days of install support"
+        ],
+        full: [
+          "كل ملفات المصدر: HTML وCSS وJS والصور",
+          "دليل تعديل الكود",
+          "تحديثات سنة كاملة",
+          "حق التعديل والعمل للعملاء، مع ترخيص مكتوب باسمك",
+          "دعم ٣٠ يوم"
+        ],
+        full_en: [
+          "Every source file: HTML, CSS, JS and images",
+          "Code editing guide",
+          "A full year of updates",
+          "Rights to modify and use on client work, with a written licence in your name",
+          "30 days of support"
+        ]
+      }),
+      order_message_ar: ORDER
+    },
+
     /* --------------------------- في الطريق --------------------------- */
     {
       slug: "school",
@@ -499,7 +583,6 @@
       }),
       order_message_ar: ORDER
     },
-    soon("booking", "قالب موقع حجوزات", "قالب موقع", "موقع حجوزات: اختيار موعد وتأكيد وإدارة الحجوزات.", "HTML · CSS · JavaScript", 4, "Booking website template"),
     soon("reviews", "قالب موقع تقييمات ومراجعات", "قالب موقع", "موقع تقييمات: صفحات أماكن وتقييمات وترتيب.", "HTML · CSS · JavaScript", 4, "Reviews and ratings template"),
     soon("blogger-magazine", "قالب بلوجر مجلة", "قالب بلوجر", "قالب بلوجر لمجلة: أقسام ومقالات مميزة وتحميل سريع.", "Blogger XML", 3, "Blogger magazine theme"),
     soon("blogger-courses", "قالب بلوجر كورسات", "قالب بلوجر", "قالب بلوجر لكورسات: دروس مرتبة ووصف وتسجيل.", "Blogger XML", 3, "Blogger courses theme"),
