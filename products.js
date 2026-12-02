@@ -164,22 +164,22 @@
           "7 days of install support"
         ],
         full: [
+          "ملفات ZIP جاهزة للتسليم لعميلك",
           "كل ملفات المصدر: القالب + assets + سكربت الاستيراد + سكربت البناء",
-          "دليل تعديل الكود",
+          "دليل التركيب ودليل تعديل الكود، بالعربي",
           "تحديثات سنة كاملة",
-          "حق التعديل والعمل للعملاء، مع ترخيص مكتوب باسمك",
           "دعم ٣٠ يوم"
         ],
         full_en: [
+          "A packaged ZIP ready to hand over to your client",
           "Every source file: theme, assets, import script, build script",
-          "Code editing guide",
+          "Arabic install guide and code editing guide",
           "A full year of updates",
-          "Rights to modify and use on client work, with a written licence in your name",
           "30 days of support"
         ]
       }),
-      full_note_ar: "مهم تعرف: كود القالب منشور على GitHub بترخيص MIT، يعني تقدر تنزّله وتستخدمه بنفسك. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه إذن استخدامه في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل، و30 يوم دعم.",
-      full_note_en: "Worth knowing: the template source is public on GitHub under MIT, so you can download and use it yourself. The Full code package is not about secrecy. It buys the licence to use it in client work, the packaged ZIP ready to hand over, the editing guide, and 30 days of support.",
+      full_note_ar: "مهم تعرف: كود القالب منشور على GitHub بترخيص MIT، يعني تقدر تنزّله وتعدّله وتستخدمه في شغل عملائك من غير ما تدفع حاجة. اللي بتدفعه في «الكود الكامل» هو التغليف والوقت: ملفات ZIP جاهزة للتسليم لعميلك، دليل تركيب ودليل تعديل بالعربي، تحديثات سنة كاملة، و30 يوم دعم.",
+      full_note_en: "Worth knowing: the template source is public on GitHub under MIT, so you can download it, edit it and use it on client work without paying anything. The Full code package sells the packaging and the time: a ZIP ready to hand to your client, the Arabic install guide and editing guide, a full year of updates, and 30 days of support.",
       order_message_ar: ORDER
     },
 
