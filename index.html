@@ -127,6 +127,8 @@
   .fact dt{color:var(--ink2)}
   .fact dd{margin:0; font-weight:600; text-align:end}
 
+  .btn-hold{background:var(--sand); color:var(--ink2); border:1px solid var(--line); cursor:not-allowed}
+  .hold-note{margin-top:10px; color:var(--ink2)}
   /* soon list */
   .soon{display:grid; gap:8px; margin-top:14px}
   @media(min-width:700px){ .soon{grid-template-columns:1fr 1fr} }
@@ -391,6 +393,8 @@ var I18N = {
     "card.order": "اطلبه على واتساب",
     "card.details": "التفاصيل والباقات",
     "card.priceNote": "السعر لمرة واحدة. الدولار تحويل تقريبي.",
+    "card.hold": "الطلب متوقف مؤقتًا",
+    "card.underReview": "الباقات تحت المراجعة، مش متاحة للطلب دلوقتي.",
     "page.back": "كل القوالب",
     "page.packages": "الباقات",
     "page.includes": "اللي فيها",
@@ -443,6 +447,8 @@ var I18N = {
     "card.order": "Order on WhatsApp",
     "card.details": "Details and packages",
     "card.priceNote": "One-off price. The dollar figure is an approximate conversion.",
+    "card.hold": "Orders paused",
+    "card.underReview": "Packages under review, not available to order right now.",
     "page.back": "All templates",
     "page.packages": "Packages",
     "page.includes": "What's inside",
@@ -507,16 +513,19 @@ function packsHTML(p, lang, compact) {
       '<div class="pack-head"><span class="pack-name">' + esc(tierName(tier, lang)) + "</span></div>" +
       '<div class="pack-price"><span class="amount num">' + fmt(tier.price_egp) + '</span> <span class="cur">' + SITE.currency.local[lang] + '</span> <span class="usd">' + (lang === "ar" ? "≈ " + tier.price_usd + " دولار" : "≈ $" + tier.price_usd) + "</span></div>" +
       (compact ? "" : "<ul>" + items + "</ul>") +
-      '<a class="btn btn-primary" href="' + waLink(orderText(p, tier, lang)) + '" target="_blank" rel="noopener">' +
-        WA_ICON + "<span>" + esc(t("card.order", lang)) + "</span></a>" +
+      (p.sales_paused
+        ? '<span class="btn btn-hold" aria-disabled="true">' + esc(t("card.hold", lang)) + "</span>"
+        : '<a class="btn btn-primary" href="' + waLink(orderText(p, tier, lang)) + '" target="_blank" rel="noopener">' +
+          WA_ICON + "<span>" + esc(t("card.order", lang)) + "</span></a>") +
     "</div>";
-  }).join("") + "</div>";
+  }).join("") + "</div>" +
+  (p.sales_paused ? '<p class="note hold-note">' + esc(t("card.underReview", lang)) + "</p>" : "");
 }
 
 function previewActions(p, lang) {
   var html = '<div class="actions">' +
     '<a class="btn btn-primary" href="' + esc(p.preview_url) + '" target="_blank" rel="noopener">' + esc(t("card.preview", lang)) + "</a>" +
-    '<a class="btn btn-ghost" href="' + esc(p.demo_url) + '" target="_blank" rel="noopener">' + esc(t("card.demo", lang)) + "</a>" +
+    '<a class="btn btn-ghost" href="' + esc(p.demo_url) + '" target="_blank" rel="noopener">' + esc(f(p, "demo_label", lang) || t("card.demo", lang)) + "</a>" +
   "</div>";
   if (f(p, "demo_note", lang)) html += '<p class="note">' + esc(f(p, "demo_note", lang)) + "</p>";
   if (f(p, "demo_login", lang)) html += '<p class="note demo-login">' + esc(f(p, "demo_login", lang)) + "</p>";
