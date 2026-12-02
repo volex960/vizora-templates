@@ -799,8 +799,90 @@
       order_message_en: "Hi VIZORA, I'd like to buy {product} — the “{package}” ({price} EGP). What are the payment details?"
     },
 
+    {
+      slug: "php-inventory",
+      status: "live",
+      demo_label_ar: "جرّب السكربت",
+      demo_label_en: "Try the script",
+      name_ar: "VIZORA Inventory — سكربت PHP لإدارة مخزن صغير",
+      name_en: "VIZORA Inventory — PHP script for a small warehouse",
+      category_ar: "سكربت PHP",
+      category_en: "PHP script",
+      tagline_ar: "سكربت مخزن بلا إطار عمل: لوحة بأرقام المخزن، تنبيه نقص بحد طلب لكل صنف، حركات توريد وصرف بتحدّث الكمية في معاملة واحدة، سجل حركات وتقارير وتصدير CSV. PHP ٨ وPDO SQLite بملف قاعدة بيانات واحد يتعمل لوحده.",
+      tagline_en: "An inventory script with no framework: a dashboard of the stock numbers, a low-stock alert with a reorder level per item, in and out movements that update the quantity in one transaction, a movement log, reports and CSV export. PHP 8 and PDO SQLite, on a single database file it creates itself.",
+      bullets_ar: [
+        "لوحة المخزن: عدد الأصناف، الوحدات، وقيمة المخزن بالتكلفة وبالبيع",
+        "تنبيه نقص تلقائي: كل صنف له حد طلب، والأصناف اللي وصلت الحد أو عدّته تظهر الأول بكمية الاقتراح",
+        "حركات توريد وصرف بتحدّث الكمية في معاملة واحدة: مفيش كمية سالبة ولا حركة بلا أثر",
+        "سجل حركات بتصفية بالتاريخ والنوع والصنف، وتقارير قيمة المخزن حسب التصنيف وحركة الوحدات",
+        "تصدير CSV للأصناف والحركات بترميز يفتح عربي صح في Excel",
+        "واجهة عربية RTL بلا مكتبات تعمل على الجوال، وحماية: CSRF في كل نموذج، كلمات مرور بهاش password_hash، وجلسة بكوكي HttpOnly"
+      ],
+      bullets_en: [
+        "Stock dashboard: item count, units, and stock value at cost and at sale price",
+        "Automatic low-stock alert: every item has a reorder level, and items that reached or passed it come first with a suggested quantity",
+        "In and out movements update the quantity in a single transaction: no negative quantity and no movement without an effect",
+        "A movement log filtered by date, type and item, plus reports on stock value by category and unit movement",
+        "CSV export for items and movements, encoded to open Arabic correctly in Excel",
+        "Arabic RTL interface with no libraries that works on phones, and the guards: CSRF on every form, passwords hashed with password_hash, and an HttpOnly session cookie"
+      ],
+      preview_url: "https://volex960.github.io/php-inventory/",
+      demo_url: "https://volex960.github.io/php-inventory/demo/",
+      demo_note_ar: "زر «جرّب السكربت» بيفتح السكربت شغال بـ PHP ٨٫٢ جوه المتصفح، بلا استضافة وبلا تركيب. البيانات في التجربة خيالية وبترجع لحالتها مع كل إعادة تحميل.",
+      demo_note_en: "The try-it button runs the script on real PHP 8.2 inside your browser, with no hosting and no install. The data in the demo is fictional and resets on every reload.",
+      thumbnail: "https://volex960.github.io/php-inventory/store/thumbnail.png",
+      screenshots: [
+        "https://volex960.github.io/php-inventory/store/screenshot-dashboard.png",
+        "https://volex960.github.io/php-inventory/store/screenshot-products.png",
+        "https://volex960.github.io/php-inventory/store/screenshot-reports.png",
+        "https://volex960.github.io/php-inventory/store/screenshot-mobile.png"
+      ],
+      repo_url: "https://github.com/volex960/php-inventory",
+      stack: "PHP 8 · PDO SQLite",
+      licence_ar: "ترخيص VIZORA التجاري ١٫٠: استخدام لمشروع واحد، تعديل حر، بلا إعادة بيع.",
+      licence_en: "VIZORA Commercial License v1.0: one project, free to edit, no resale.",
+      not_included_ar: [
+        "مفيش فواتير ولا مبيعات ولا حسابات عملاء: مخزن وحركات بس",
+        "مفيش صلاحيات متعددة من الواجهة: حساب مدير واحد",
+        "مفيش باركود ولا طباعة ملصقات ولا ربط بأجهزة قارئ",
+        "لا تحديثات مجدولة ولا فترة دعم؛ أي دعم أو تعديل لاحق يُتفق عليه كتابةً"
+      ],
+      not_included_en: [
+        "No invoices, no sales and no customer accounts: stock and movements only",
+        "No multi-user roles from the interface: a single admin account",
+        "No barcode, no label printing and no scanner integration",
+        "No scheduled updates and no support period; any later support or edit is agreed in writing"
+      ],
+      full_note_ar: "مهم تعرف: كود السكربت منشور على GitHub بشكل عام، واللي بتدفعه هو الترخيص والملفات والدليل — مش مقابل حصرية. التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده.",
+      full_note_en: "Worth knowing: the script code is public on GitHub; what you pay for is the licence, the files and the guide, not exclusivity. What you get is the files and the guide as they are at purchase, and any later support or edit is agreed separately in writing.",
+      tiers: [
+        {
+          id: "standard",
+          name_ar: "حزمة واحدة",
+          name_en: "Single package",
+          price_egp: 950,
+          price_usd: Math.round(950 / RATE),
+          includes_ar: [
+            "ملفات السكربت كاملة (PHP غير مصغّر) + دليل التركيب بالعربية",
+            "ترخيص VIZORA التجاري ١٫٠ لاستخدام في مشروع واحد: تعديل حر، بلا إعادة بيع",
+            "محتاجش Composer ولا قاعدة بيانات خارجية: ملف SQLite واحد بيتعمل لوحده",
+            "يعمل على PHP ٨٫٠+ مع pdo_sqlite، وعلى أي استضافة مشتركة فيها الاتنين",
+            "التسليم هو الملفات والدليل زي ما هما وقت الشراء، وأي دعم أو تعديل بعد كده بيتفق عليه كتابةً لوحده"
+          ],
+          includes_en: [
+            "The complete script files (unminified PHP) plus the Arabic install guide",
+            "VIZORA Commercial License v1.0 for one project: free to edit, no resale",
+            "No Composer and no external database: one SQLite file it creates itself",
+            "Runs on PHP 8.0+ with pdo_sqlite, on any shared host that has both",
+            "What you get is the files and the guide as they are at purchase; any later support or edit is agreed separately in writing"
+          ]
+        }
+      ],
+      order_message_ar: "مرحبًا VIZORA، عايز أشتري {product} — «{package}» ({price} ج.م). ممكن تفاصيل الدفع؟",
+      order_message_en: "Hi VIZORA, I'd like to buy {product} — the “{package}” ({price} EGP). What are the payment details?"
+    },
+
     soon("blogger-magazine", "قالب بلوجر مجلة", "قالب بلوجر", "قالب بلوجر لمجلة: أقسام ومقالات مميزة وتحميل سريع.", "Blogger XML", 3, "Blogger magazine theme"),
-    soon("php-inventory", "نظام مخازن PHP", "نظام ويب", "نظام مخازن: أصناف وحركة وتقارير.", "PHP · MySQL", 5, "PHP inventory system"),
     soon("laravel-lms", "منصة كورسات Laravel", "منصة ويب", "منصة تعليم: كورسات ودروس وطلاب.", "Laravel · MySQL", 8, "Laravel LMS platform")
   ];
 })();
