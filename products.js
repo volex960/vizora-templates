@@ -183,6 +183,90 @@
       order_message_ar: ORDER
     },
 
+    {
+      slug: "hotel",
+      status: "live",
+      name_ar: "قالب موقع فندق مِراس النيل",
+      name_en: "Miras El Nil hotel website template",
+      category_ar: "قالب موقع",
+      category_en: "Website template",
+      tagline_ar: "موقع فندق عربي كامل: ست صفحات، شريط بحث عن توفر الغرف، حجز، لوحة حجوزات، وبوابة ضيف، من غير أي مكتبة خارجية.",
+      tagline_en: "A complete Arabic hotel website: six pages, a room availability search bar, a booking flow, a reservations dashboard and a guest portal, with no external libraries.",
+      bullets_ar: [
+        "ست صفحات: الرئيسية، الغرف والأجنحة، التجارب، العروض، الحجز، تواصل",
+        "شريط بحث عن التوفر (الوصول والمغادرة والضيوف ونوع الغرفة) وخمس فئات غرف بأسعارها",
+        "ست تجارب قابلة للحجز من الاستقبال: المطعم، مسبح السطح، السبا، رحلات الأقصر، قاعة الاجتماعات، خدمة الغرف",
+        "لوحة حجوزات: مؤشرات اليوم وقائمة الوصول، الحجوزات ببحث وتصفية وإضافة، حالة ١٢ غرفة، الضيوف المقيمون",
+        "بوابة ضيف: تفاصيل الإقامة، خدمات الغرفة، الطلبات، والفاتورة والرصيد المتبقي",
+        "HTML وCSS وJavaScript خالص: مفيش jQuery ولا Bootstrap ولا خطوط خارجية، والأيقونات SVG مضمّنة"
+      ],
+      bullets_en: [
+        "Six pages: home, rooms, experiences, offers, booking, contact",
+        "An availability search bar (arrival, departure, guests, room type) and five room categories with prices",
+        "Six experiences bookable from reception: the restaurant, rooftop pool, spa, Luxor trips, meeting room, room service",
+        "Reservations dashboard: today's numbers and arrivals, bookings with search, filter and add, the status of 12 rooms, in-house guests",
+        "Guest portal: stay details, room service, requests, and the invoice with the remaining balance",
+        "Plain HTML, CSS and JavaScript: no jQuery, no Bootstrap, no external fonts, inline SVG icons"
+      ],
+      preview_url: "https://volex960.github.io/hotel/",
+      demo_url: "https://volex960.github.io/hotel/demo/",
+      demo_note_ar: "الديمو على فندق مِراس النيل ببيانات وهمية ولا يحتاج تسجيل.",
+      demo_note_en: "The demo runs the Miras El Nil hotel on sample data and needs no sign-up.",
+      demo_login_ar: "دخول الديمو: admin@demo.com (مديرة الحجوزات) أو guest@demo.com (ضيف، غرفة ٢٠٤)، كلمة السر demo1234.",
+      demo_login_en: "Demo logins: admin@demo.com (reservations manager) or guest@demo.com (guest, room 204), password demo1234.",
+      thumbnail: "https://volex960.github.io/hotel/store/thumbnail.png",
+      screenshots: [
+        "https://volex960.github.io/hotel/store/screenshot-home.png",
+        "https://volex960.github.io/hotel/store/screenshot-dashboard.png"
+      ],
+      repo_url: "https://github.com/volex960/hotel",
+      stack: "HTML · CSS · JavaScript",
+      pages: 6,
+      licence_ar: "ترخيص VIZORA التجاري ١٫٠: استخدام في موقع واحد، والتعديل مسموح داخل موقعك.",
+      licence_en: "VIZORA Commercial License v1.0: one site, edits allowed within your own site.",
+      not_included_ar: [
+        "الاستضافة أو الدومين",
+        "اللوحات والحجز ببيانات في المتصفح: مفيش قاعدة بيانات ولا ربط بنظام حجوزات حقيقي ولا بوابة دفع، ونموذج الحجز بيعرض رسالة نجاح بس"
+      ],
+      not_included_en: [
+        "Hosting or a domain",
+        "The dashboards and booking run on in-browser sample data: no database, no live booking engine, no payment gateway, and the booking form only shows a success message"
+      ],
+      full_note_ar: "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه ترخيص استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل، و30 يوم دعم.",
+      full_note_en: "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide, and 30 days of support.",
+      tiers: tiers(450, 1000, {
+        standard: [
+          "ملفات الموقع كاملة، جاهزة للنشر على أي استضافة",
+          "دليل تركيب بالعربي خطوة بخطوة",
+          "تحديثات سنة كاملة",
+          "ترخيص لموقع واحد",
+          "دعم تركيب ٧ أيام"
+        ],
+        standard_en: [
+          "The full site files, ready to publish on any host",
+          "Arabic install guide, step by step",
+          "A full year of updates",
+          "Licence for one site",
+          "7 days of install support"
+        ],
+        full: [
+          "كل ملفات المصدر: HTML وCSS وJS والصور",
+          "دليل تعديل الكود",
+          "تحديثات سنة كاملة",
+          "حق التعديل والعمل للعملاء، مع ترخيص مكتوب باسمك",
+          "دعم ٣٠ يوم"
+        ],
+        full_en: [
+          "Every source file: HTML, CSS, JS and images",
+          "Code editing guide",
+          "A full year of updates",
+          "Rights to modify and use on client work, with a written licence in your name",
+          "30 days of support"
+        ]
+      }),
+      order_message_ar: ORDER
+    },
+
     /* --------------------------- في الطريق --------------------------- */
     {
       slug: "school",
@@ -415,7 +499,6 @@
       }),
       order_message_ar: ORDER
     },
-    soon("hotel", "قالب فندق ومنتجع", "قالب موقع", "موقع فندق: الغرف والمرافق ومعرض صور والحجز.", "HTML · CSS · JavaScript", 6, "Hotel and resort template"),
     soon("booking", "قالب موقع حجوزات", "قالب موقع", "موقع حجوزات: اختيار موعد وتأكيد وإدارة الحجوزات.", "HTML · CSS · JavaScript", 4, "Booking website template"),
     soon("reviews", "قالب موقع تقييمات ومراجعات", "قالب موقع", "موقع تقييمات: صفحات أماكن وتقييمات وترتيب.", "HTML · CSS · JavaScript", 4, "Reviews and ratings template"),
     soon("blogger-magazine", "قالب بلوجر مجلة", "قالب بلوجر", "قالب بلوجر لمجلة: أقسام ومقالات مميزة وتحميل سريع.", "Blogger XML", 3, "Blogger magazine theme"),
