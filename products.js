@@ -351,6 +351,92 @@
       order_message_ar: ORDER
     },
 
+    {
+      slug: "reviews",
+      status: "live",
+      name_ar: "قالب موقع تقييمات مِرصد",
+      name_en: "Mirsad reviews directory template",
+      category_ar: "قالب موقع",
+      category_en: "Website template",
+      tagline_ar: "دليل تقييمات عربي كامل: ست صفحات، دليل أنشطة بتصفية وترتيب، صفحة نشاط بتوزيع النجوم، نموذج كتابة تقييم، لوحة مراجعة، وبوابة لصاحب النشاط.",
+      tagline_en: "A complete Arabic reviews directory: six pages with a searchable business directory, per-business rating breakdowns and a review form, plus a moderation dashboard and an owner portal.",
+      bullets_ar: [
+        "ست صفحات: الرئيسية، دليل الأنشطة، صفحة نشاط، أضف تقييمًا، كيف يعمل، تواصل",
+        "دليل أنشطة بتصفية بالنوع وترتيب، مع التقييم وعدد المراجعات والمنطقة لكل نشاط",
+        "صفحة نشاط: متوسط التقييم، توزيع النجوم، البيانات والمواعيد، وقائمة تقييمات بأزرار «مفيد»",
+        "نموذج تقييم بنجوم تفاعلية وعنوان ونص وتاريخ الزيارة وتأكيد الزيارة، بتحقق كامل من البيانات",
+        "لوحة إدارة: طابور مراجعة بقبول ورفض، مؤشرات اليوم، توزيع النجوم، البلاغات المفتوحة، وجداول الأنشطة والتقييمات",
+        "بوابة صاحب النشاط: متوسط التقييم، توزيع النجوم، اتجاه ٦ أشهر، والرد على التقييمات",
+        "HTML وCSS وJavaScript خالص: مفيش jQuery ولا Bootstrap ولا خطوط خارجية، والأيقونات SVG مضمّنة"
+      ],
+      bullets_en: [
+        "Six pages: home, the business directory, a business page, write a review, how it works, contact",
+        "A directory with type filtering and sorting, showing each business's rating, review count and area",
+        "Business page: average rating, star breakdown, business details and hours, and reviews with a helpful button",
+        "A review form with interactive stars, title and text, visit date and visit confirmation, with full client-side validation",
+        "Admin dashboard: an approve and reject moderation queue, today's numbers, star distribution, open reports, and tables of businesses and published reviews",
+        "Owner portal: average rating, star distribution, a six-month trend, and replies to reviews",
+        "Plain HTML, CSS and JavaScript: no jQuery, no Bootstrap, no external fonts, inline SVG icons"
+      ],
+      preview_url: "https://volex960.github.io/reviews/",
+      demo_url: "https://volex960.github.io/reviews/demo/",
+      demo_note_ar: "الديمو على دليل مِرصد ببيانات وهمية ولا يحتاج تسجيل.",
+      demo_note_en: "The demo runs the Mirsad directory on sample data and needs no sign-up.",
+      demo_login_ar: "دخول الديمو: admin@demo.com (مديرة المحتوى) أو owner@demo.com (صاحب نشاط)، كلمة السر demo1234.",
+      demo_login_en: "Demo logins: admin@demo.com (content moderator) or owner@demo.com (business owner), password demo1234.",
+      thumbnail: "https://volex960.github.io/reviews/store/thumbnail.png",
+      screenshots: [
+        "https://volex960.github.io/reviews/store/screenshot-home.png",
+        "https://volex960.github.io/reviews/store/screenshot-dashboard.png"
+      ],
+      repo_url: "https://github.com/volex960/reviews",
+      stack: "HTML · CSS · JavaScript",
+      pages: 6,
+      licence_ar: "ترخيص VIZORA التجاري ١٫٠: استخدام في موقع واحد، والتعديل مسموح داخل موقعك.",
+      licence_en: "VIZORA Commercial License v1.0: one site, edits allowed within your own site.",
+      not_included_ar: [
+        "الاستضافة أو الدومين",
+        "من غير خادم ولا قاعدة بيانات: التقييمات بتتحفظ في المتصفح بس، ومتوسط التقييم مش محسوب فعليًا (الأرقام المكتوبة في الصفحات ثابتة)، والنموذج بيتحقق ويعرض رسالة نجاح بس، ومفيش حسابات مستخدمين حقيقية ولا رفع صور مع التقييم"
+      ],
+      not_included_en: [
+        "Hosting or a domain",
+        "No server and no database: reviews are saved in the browser only, the average rating is not actually computed (the numbers written into the pages are fixed), the review form validates and shows a success message but sends nothing, and there are no real user accounts and no photo uploads with reviews"
+      ],
+      full_note_ar: "مهم تعرف: الكود منشور على GitHub وتقدر تشوفه قبل ما تشتري. اللي بتدفعه في «الكود الكامل» مش مقابل سرية: بتاخد بيه ترخيص استخدام القالب في شغل عملائك، وملفات ZIP جاهزة للتسليم، ودليل تعديل، و30 يوم دعم.",
+      full_note_en: "Worth knowing: the source is public on GitHub, so you can read it before you buy. The Full code package is not about secrecy. It buys the licence to use the template in client work, the packaged ZIP ready to hand over, the editing guide, and 30 days of support.",
+      tiers: tiers(450, 1000, {
+        standard: [
+          "ملفات الموقع كاملة، جاهزة للنشر على أي استضافة",
+          "دليل تركيب بالعربي خطوة بخطوة",
+          "تحديثات سنة كاملة",
+          "ترخيص لموقع واحد",
+          "دعم تركيب ٧ أيام"
+        ],
+        standard_en: [
+          "The full site files, ready to publish on any host",
+          "Arabic install guide, step by step",
+          "A full year of updates",
+          "Licence for one site",
+          "7 days of install support"
+        ],
+        full: [
+          "كل ملفات المصدر: HTML وCSS وJS والصور",
+          "دليل تعديل الكود",
+          "تحديثات سنة كاملة",
+          "حق التعديل والعمل للعملاء، مع ترخيص مكتوب باسمك",
+          "دعم ٣٠ يوم"
+        ],
+        full_en: [
+          "Every source file: HTML, CSS, JS and images",
+          "Code editing guide",
+          "A full year of updates",
+          "Rights to modify and use on client work, with a written licence in your name",
+          "30 days of support"
+        ]
+      }),
+      order_message_ar: ORDER
+    },
+
     /* --------------------------- في الطريق --------------------------- */
     {
       slug: "school",
@@ -583,7 +669,6 @@
       }),
       order_message_ar: ORDER
     },
-    soon("reviews", "قالب موقع تقييمات ومراجعات", "قالب موقع", "موقع تقييمات: صفحات أماكن وتقييمات وترتيب.", "HTML · CSS · JavaScript", 4, "Reviews and ratings template"),
     soon("blogger-magazine", "قالب بلوجر مجلة", "قالب بلوجر", "قالب بلوجر لمجلة: أقسام ومقالات مميزة وتحميل سريع.", "Blogger XML", 3, "Blogger magazine theme"),
     soon("blogger-courses", "قالب بلوجر كورسات", "قالب بلوجر", "قالب بلوجر لكورسات: دروس مرتبة ووصف وتسجيل.", "Blogger XML", 3, "Blogger courses theme"),
     soon("wp-business", "قالب ووردبريس شركة", "قالب ووردبريس", "قالب ووردبريس لشركة: صفحات جاهزة وتخصيص من لوحة التحكم.", "WordPress", 6, "WordPress business theme"),
