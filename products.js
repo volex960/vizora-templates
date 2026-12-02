@@ -440,16 +440,19 @@
     {
       slug: "blogger-courses",
       status: "live",
+      sales_paused: true,
+      demo_label_ar: "عرض تصميمي",
+      demo_label_en: "Design preview",
       name_ar: "قالب مدونة دورات مَسار",
       name_en: "MASAR course-blog template",
       category_ar: "قالب بلوجر",
       category_en: "Blogger template",
-      tagline_ar: "قالب Blogger عربي لمدونة دورات أو أكاديمية صغيرة: واجهة، صفحة دورة بمنهج أسبوعي، تصنيفات، صفحة مدرب، وصفحة تواصل، في ملف قالب واحد بلا مكتبات خارجية.",
-      tagline_en: "An Arabic Blogger theme for a course blog or small academy: a home page, a course page with a weekly outline, categories, an instructor page and a contact page, in a single theme file with no external libraries.",
+      tagline_ar: "قالب Blogger عربي لمدونة دورات أو أكاديمية صغيرة: صفحة رئيسية وبطاقات دورات، صفحة دورة بمنهج أسبوعي، وتصنيفات على صفحات الوسم، في ملف قالب واحد بلا مكتبات خارجية.",
+      tagline_en: "An Arabic Blogger theme for a course blog or small academy: a home page with course cards, a course page with a weekly outline, and categories on Blogger label pages, in a single theme file with no external libraries.",
       bullets_ar: [
         "صفحة رئيسية بقسم تعريفي وبطاقات دورات (المستوى، المدة، السعر)",
         "صفحة دورة بمنهج أسبوعي وقائمة «ما لا تشمله الدورة» وسياسة استرداد",
-        "تصنيفات تعمل على صفحات الوسم في Blogger، وصفحة مدرب مستقلة، وصفحة تواصل",
+        "تصنيفات تعمل على صفحات الوسم في Blogger، وصفحتا مدرب وتواصل كعرض تصميمي بس، مش جزء من القالب المستورد",
         "ملف قالب واحد بلا JavaScript ولا مكتبات خارجية ولا خطوط CDN: CSS فقط",
         "RTL كامل ومتجاوب: اتقاس على 1440 و390 بكسل بلا تمرير أفقي",
         "مستورد ومفحوص على مدونة Blogger حقيقية: الواجهة وصفحة دورة وصفحة وسم"
@@ -457,7 +460,7 @@
       bullets_en: [
         "A home page with an intro section and course cards (level, duration, price)",
         "A course page with a weekly outline, a what-is-not-included list and a refund policy",
-        "Categories that work on Blogger label pages, a standalone instructor page and a contact page",
+        "Categories that work on Blogger label pages, with instructor and contact pages as a design preview only, not part of the imported theme",
         "One theme file with no JavaScript, no external libraries and no CDN fonts: CSS only",
         "Fully RTL and responsive: measured at 1440 and 390 pixels with no horizontal scroll",
         "Imported and checked on a real Blogger blog: the home page, a course page and a label page"
