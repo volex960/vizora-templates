@@ -81,4 +81,4 @@ GitHub Pages من فرع `main`، من الجذر (root). مفيش خطوة بن
 
 - صور قالب الوظائف من الديمو الحي: https://volex960.github.io/auto-jobs-blogger/demo/
 - القالب مفتوح المصدر بترخيص MIT: https://github.com/volex960/auto-jobs-blogger
-- الواتساب اللي بيستقبل الطلبات: +44 7426 112003
+- الإيميل اللي بيستقبل الطلبات: volex131@gmail.com
