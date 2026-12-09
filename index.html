@@ -282,7 +282,7 @@
     <div class="foot-top">
       <span class="foot-brand">VIZORA</span>
       <div class="foot-links">
-        <a class="wa-link" href="#contact">واتساب <span class="ltr num">+44 7426 112003</span></a>
+        <a class="wa-link" href="#contact">إيميل <span class="ltr num">volex131@gmail.com</span></a>
         <a href="https://www.facebook.com/share/1EJ5mgVZzJ/" target="_blank" rel="noopener" data-i18n="foot.fb">فيسبوك</a>
         <a href="#products" data-i18n="foot.products">القوالب</a>
       </div>
@@ -292,7 +292,7 @@
 </footer>
 
 <noscript>
-  <div class="wrap"><p class="noscript">الصفحة محتاجة JavaScript عشان تظهر القوالب والباقات. كلّمنا على واتساب على <span class="ltr num">+44 7426 112003</span>.</p></div>
+  <div class="wrap"><p class="noscript">الصفحة محتاجة JavaScript عشان تظهر القوالب والباقات. كلّمنا على الإيميل <span class="ltr num">volex131@gmail.com</span>.</p></div>
 </noscript>
 
 <script src="products.js"></script>
@@ -302,7 +302,7 @@
    بيانات المنتجات والأسعار كلها في products.js.
    ========================================================================== */
 var SITE = {
-  whatsapp: "447426112003",
+  whatsapp: "",
   currency: { local: { ar: "ج.م", en: "EGP" } },
   /* مكان بيانات الدفع — فاضي عن قصد. لما تحط نص (رقم محفظة أو طريقة تحويل)
      هيظهر تلقائي في قسم «إزاي بتشتري». */
@@ -473,7 +473,7 @@ function f(obj, base, lang) {
   return v === undefined || v === null ? "" : v;
 }
 function waLink(text) {
-  return "https://wa.me/" + SITE.whatsapp + "?text=" + encodeURIComponent(text);
+  return "mailto:volex131@gmail.com?subject=" + encodeURIComponent("طلب") + "&body=" + encodeURIComponent(text);
 }
 function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
 function esc(s) {
